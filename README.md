@@ -96,3 +96,13 @@ Prediction Output: Next-day closing price
 🧠 Use ensemble deep learning models (GRU + LSTM).
 
 💬 Add news sentiment analysis to improve accuracy.
+
+👨‍💻 Team Members
+
+Developed By:
+
+🧑‍💻 Mohd Ashar Ansari
+
+🧑‍💻 Mohd Ahmad
+
+🧑‍💻 Mohd Amaan Siddiqui
